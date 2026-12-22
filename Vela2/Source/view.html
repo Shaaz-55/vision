@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vela Arc • Fit and hardware study</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1320px;background:#f8f8f4;color:#142e37;font:17px/1.53 -apple-system,BlinkMacSystemFont,Arial,sans-serif;padding:3.4vw}header,nav,aside,section{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header{justify-content:space-between;border-bottom:1px solid #bccbca;margin-bottom:24px;padding-bottom:14px}h1,h2,h3,p{margin:0}h1{font-size:40px;letter-spacing:-1.6px}small,summary{font-size:13px;font-weight:650;letter-spacing:1.6px;text-transform:uppercase;color:#00675f}button{border:1px solid #b5cac9;background:transparent;padding:10px 17px;border-radius:24px;color:inherit;cursor:pointer;font:inherit;font-size:15px;font-weight:600}button[aria-pressed=true]{background:#143441;color:white}button:hover{border-color:#028076}button:focus-visible,canvas:focus-visible{outline:3px solid #df7921}nav{gap:7px}nav span{flex:1}figure{margin:18px 0 12px;position:relative;border-radius:23px;background:linear-gradient(#e2eaec,#f6f8f6);overflow:hidden}canvas,img{width:100%;height:clamp(290px,47vw,630px);display:block;object-fit:contain}canvas{touch-action:none;cursor:grab}canvas:active{cursor:grabbing}[hidden]{display:none!important}aside{justify-content:space-between;font-size:14px;color:#3e5b61}label{cursor:pointer}input{accent-color:#00746a;width:17px;height:17px;vertical-align:middle}section{align-items:start;gap:3%;margin:30px 0}article{flex:1;min-width:245px;margin-bottom:15px}h3{font-size:21px;margin:5px 0}p{font-size:16px;color:#364e56}a{color:#066961}details{border-top:1px solid #b5cac9;padding:18px 0}details p{max-width:960px;margin:10px 0}summary{cursor:pointer}footer{padding-top:18px;color:#597076;font-size:14px}#label{position:absolute;left:4%;top:5%;font-size:13px;color:#265663;pointer-events:none}#status{max-width:850px;padding:12px 0} @media(max-width:700px){article{min-width:100%}nav span{display:none}button{padding:8px 10px}body{padding:5vw}h1{font-size:33px}}
+</style>
+<header><h1>Vela Arc</h1><small>02 &nbsp; / &nbsp; Wearable design study</small></header>
+<nav aria-label="Design view"><button data-model="Shade" aria-pressed="true">Shade</button><button data-model="Open">Open brow</button><button data-model="System">Full system</button><span></span><button id="rotate">Explore in 3D</button><button id="reset" hidden>Reset view</button></nav>
+<figure><img id="art" alt="Vela Arc CAD render"><canvas id="c" tabindex="0" hidden aria-label="Rotate with arrow keys. Zoom with plus and minus."></canvas><b id="label"></b></figure>
+<aside id="tools" hidden><label><input type="checkbox" id="shut"> Camera covered</label><label><input type="checkbox" id="inside"> Reveal internals</label><span>Drag or use arrow keys to rotate. Scroll or use + / − to zoom.</span></aside>
+<p id="status" aria-live="polite"></p>
+<section><article><small>01 / Privacy</small><h3>Feel the camera close</h3><p>A ribbed slider moves 10 mm over the centre lens. The two range sensors stay exposed. Closing the shutter blocks camera-based reading and video. Microphones remain uncovered.</p></article>
+<article><small>02 / Controls</small><h3>Find controls by touch</h3><p>A raised dot marks repeat and cancel. Two ridges mark volume on the opposite side. The pack separates the guarded orange SOS button from the teal sharing switch.</p></article>
+<article><small>03 / Fit</small><h3>Choose the front</h3><p>Leave the lower view open or attach the two rims. Each opening measures 53 × 43.6 mm with a 22 mm bridge. The brow is 150 mm wide with 137 mm between straight temple walls.</p></article></section>
+<details open><summary>Weight and competitive target</summary>
+<p><a href="https://oculosense.co.in/drishti-live.html">Oculosense lists Drishti Live</a> at 49 g and from ₹50,000, with offline reading, currency recognition and obstacle detection plus connected live assistance. Those are manufacturer claims. The belt pack adds weight and a cable to Arc, so compare head load and total carry weight separately.</p>
+<p>Arc targets 42 g worn on the head. Fusion estimates 15.54 g for the open PA12 structure and shutter, including the nose pad shapes. This leaves 26.46 g for the rest of the head assembly, including electronics, controls, wiring, fasteners and the supported cable. The rims add 2.13 g. Two 1 mm blanks add about 5.38 g if the lens material is 1.20 g/cm³. That leaves 18.95 g for the remaining hardware in Shade. The belt enclosure alone is 77.45 g. Weigh a populated prototype before claiming a weight advantage.</p>
+<p>The original plan estimates ₹39,789 for one prototype. Added hardware has not been priced. The 42 g target and a retail price below ₹50,000 are design goals.</p></details>
+<details><summary>What still needs engineering</summary>
+<p>The Fusion models are fit studies. Electronics and optics are simplified volumes with PA12 proxy masses. The CAD does not establish lens performance, actual board fit, attachment strength, flex life, shutter sealing, release force, splash resistance, thermal limits or battery life. The tether endpoints are modeled separately. Wiring, final retention details, a rated breakaway and the full cable remain to be engineered.</p>
+<p>The proposed offline functions are local obstacle alerts, print and currency reading, saved walking routes, and Hindi and Gujarati voice control. Directional haptics and open-ear audio provide separate feedback channels. For connected help, require wearer approval for each session, announce sharing and terminate it on switch-off. Confirm SOS delivery only after acknowledgement. With no connection, indicate an unsent request. All of these behaviours require software and hardware integration.</p>
+<p>Check fit with usual eyewear, pressure points and head movement. Verify the slider prevents image capture across the full field of view. Test blocked sensors and disconnected cables. In a supervised closed course, measure late and missed alerts for overhead obstacles in sun and shade. The original brief targets at least 1.5 seconds of felt warning at 1 m/s and a 250 ms 95th-percentile response. Do not infer that a crossing is clear or rely on this model for mobility.</p></details>
+<footer>Dimensions adapted from the <a href="https://www.ray-ban.com/usa/electronics/RW4011ray-ban%20meta%20gen%203%20wayfarer-black/8056266261473">Ray-Ban Meta Wayfarer 53–22</a>. The fit requires wearer trials. All views use the Fusion geometry.</footer>
+<script>
+const $=id=>document.getElementById(id),cv=$('c'),gl=cv.getContext('webgl',{alpha:true,antialias:true}),raw=MODEL_DATA;
+const pics={Shade:"Shade_PNG",Open:"Open_PNG",System:"System_PNG"};
+let mode='Shade',live=false,az=.52,el=.27,zoom=1,prog,parts=[];
+const palette={ink:[34,49,63],pad:[71,94,108],sea:[18,173,166],ivory:[234,248,230],eye:[10,22,30],lens:[69,108,115],red:[243,66,40],amber:[255,146,37],pcb:[34,127,96]};
+function init(){
+const shader=(type,src)=>{const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s};
+prog=gl.createProgram();gl.attachShader(prog,shader(gl.VERTEX_SHADER,'attribute vec3 p,n;uniform vec3 u,v,w,o;uniform vec2 k;uniform float dx;varying vec3 N;void main(){vec3 a=p-o+vec3(dx,0.,0.);N=vec3(dot(n,u),dot(n,v),dot(n,w));gl_Position=vec4(dot(a,u)*k.x,dot(a,v)*k.y,-dot(a,w)/600.,1.);}'));
+gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,'precision mediump float;varying vec3 N;uniform vec3 color;void main(){vec3 a=normalize(N);if(a.z<0.)a=-a;float t=max(0.,dot(a,normalize(vec3(-.36,.7,.67))));gl_FragColor=vec4(color*(.63+.52*t)+vec3(.12*pow(1.-a.z,3.)+.13*pow(t,20.)),1.);}'));
+gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error('WebGL link failed');gl.useProgram(prog);gl.enable(gl.DEPTH_TEST);
+const decode=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer;
+parts=raw.map(([g,name,col,v,i])=>{let a=new Float32Array(decode(v)),idx=new Uint16Array(decode(i)),out=new Float32Array(idx.length*6);for(let j=0;j<idx.length;j+=3){let b=idx[j]*3,h=idx[j+1]*3,l=idx[j+2]*3;
+let x=a[h]-a[b],y=a[h+1]-a[b+1],z=a[h+2]-a[b+2],r=a[l]-a[b],s=a[l+1]-a[b+1],t=a[l+2]-a[b+2],normal=[y*t-z*s,z*r-x*t,x*s-y*r];
+for(let f=j;f<j+3;f++){out.set(a.subarray(idx[f]*3,idx[f]*3+3),f*6);out.set(normal,f*6+3)}}
+let buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,out,gl.STATIC_DRAW);return {g,name,col,buf,len:idx.length}});
+}
+function draw(){
+if(!live)return;
+const k=Math.min(devicePixelRatio||1,2),W=Math.round(cv.clientWidth*k),H=Math.round(cv.clientHeight*k);if(cv.width!=W||cv.height!=H){cv.width=W;cv.height=H}
+gl.viewport(0,0,W,H);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+const loc=n=>gl.getUniformLocation(prog,n),sin=Math.sin,cos=Math.cos,F=mode=='System';
+let scale=zoom*1.72/Math.max((F?330:225)/W,(F?202:124)/H);
+gl.uniform3f(loc('u'),cos(az),sin(az),0);gl.uniform3f(loc('v'),-sin(az)*sin(el),cos(az)*sin(el),cos(el));gl.uniform3f(loc('w'),sin(az)*cos(el),-cos(az)*cos(el),sin(el));gl.uniform3f(loc('o'),F?67:0,F?46:69,F?0:mode=='Shade'?-15:-7);gl.uniform2f(loc('k'),scale/W,scale/H);
+for(let {g,name,col,buf,len} of parts){if(!F&&g.startsWith('Pack')||mode=='Open'&&['Rims','Inserts'].includes(g))continue;
+if($('inside').checked&&(['Pack','Shutter','Rims','Inserts'].includes(g)||g=='Frame'&&/Hollow|panel|Rear|temple/.test(name)))continue;
+gl.bindBuffer(gl.ARRAY_BUFFER,buf);['p','n'].forEach((n,i)=>{let a=gl.getAttribLocation(prog,n);gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,3,gl.FLOAT,false,24,i*12)});
+gl.uniform3fv(loc('color'),palette[col].map(x=>x/255));gl.uniform1f(loc('dx'),name.startsWith('Slide 10')&&$('shut').checked?-10:0);gl.drawArrays(gl.TRIANGLES,0,len)}
+}
+function update(){
+$('art').src=pics[mode];$('art').hidden=live;cv.hidden=$('reset').hidden=$('tools').hidden=!live;$('rotate').textContent=live?'Studio view':'Explore in 3D';
+document.querySelectorAll('[data-model]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.model==mode));
+$('label').textContent=mode.toUpperCase()+'   /   '+(mode=='Open'?67:mode=='Shade'?71:88)+' SOLIDS';
+$('status').textContent=({Open:'The open configuration removes the lower rims and blanks. The studio view shows the shutter closed.',Shade:'Two stepped rims hold flat tint blanks. Their split pins locate in sockets beneath the brow.',System:'The separate belt pack carries the battery and computer. The cable is omitted so the two tether ends are visible.'})[mode];draw()}
+function reset(){az=.52;el=.27;zoom=1;$('shut').checked=mode=='Open';$('inside').checked=false;update()}
+document.querySelectorAll('[data-model]').forEach(b=>b.onclick=()=>{mode=b.dataset.model;reset()});
+$('reset').onclick=reset;$('rotate').onclick=()=>{live=!live;update()};$('inside').onchange=$('shut').onchange=draw;
+let pos;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pos=[e.clientX,e.clientY]};cv.onlostpointercapture=()=>pos=null;
+function move(x,y,z){az+=x;el=Math.max(-1.55,Math.min(1.55,el+y));zoom=Math.max(.45,Math.min(4,zoom*z));draw()}
+cv.onpointermove=e=>{if(pos){move((pos[0]-e.clientX)*.012,(e.clientY-pos[1])*.012,1);pos=[e.clientX,e.clientY]}};
+cv.onwheel=e=>{e.preventDefault();move(0,0,Math.exp(-e.deltaY*.0015))};
+cv.onkeydown=e=>{const step={ArrowUp:[0,.12,1],ArrowDown:[0,-.12,1],ArrowLeft:[-.12,0,1],ArrowRight:[.12,0,1],'+':[0,0,1.1],'-':[0,0,.91]}[e.key];if(step){e.preventDefault();move(...step)}};
+window.onresize=draw;reset();try{init()}catch(err){$('rotate').hidden=true;console.warn(err)}
+</script></html>

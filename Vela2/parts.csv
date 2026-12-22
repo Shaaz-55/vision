@@ -1,0 +1,89 @@
+group,part,finish,volume cm3,PA12 proxy g
+Sensors,R ToF 0 deg,eye,0.11755,0.11931
+Sensors,R Range bezel,pad,0.00917,0.00931
+Sensors,R Range window,eye,0.00423,0.00429
+Sensors,R Emitter,sea,8e-05,8e-05
+Sensors,R Ultrasonic transceiver,pad,0.33449,0.3395
+Sensors,R Acoustic membrane,eye,0.00523,0.00531
+Sensors,R Acoustic guard,pad,0.00065,0.00066
+Sensors,R Acoustic guard,pad,0.00084,0.00085
+Sensors,R Acoustic guard,pad,0.0009,0.00091
+Sensors,R Acoustic guard,pad,0.00084,0.00085
+Sensors,R Acoustic guard,pad,0.00065,0.00066
+Sensors,R MEMS,eye,0.01979,0.02009
+Sensors,R Timed red beacon,red,0.04583,0.04651
+Frame,R Push-in bridge support,pad,0.08415,0.08541
+Frame,R Nose cushion envelope,pad,0.52514,0.53302
+Sensors,L ToF 30 deg,eye,0.11755,0.11931
+Sensors,L Range bezel,pad,0.00917,0.00931
+Sensors,L Range window,eye,0.00423,0.00429
+Sensors,L Emitter,sea,8e-05,8e-05
+Sensors,L Ultrasonic transceiver,pad,0.33449,0.3395
+Sensors,L Acoustic membrane,eye,0.00523,0.00531
+Sensors,L Acoustic guard,pad,0.00065,0.00066
+Sensors,L Acoustic guard,pad,0.00084,0.00085
+Sensors,L Acoustic guard,pad,0.0009,0.00091
+Sensors,L Acoustic guard,pad,0.00084,0.00085
+Sensors,L Acoustic guard,pad,0.00065,0.00066
+Sensors,L MEMS,eye,0.01979,0.02009
+Sensors,L Timed red beacon,red,0.04583,0.04651
+Frame,L Push-in bridge support,pad,0.08413,0.0854
+Frame,L Nose cushion envelope,pad,0.52525,0.53313
+Frame,Hollow brow,ink,4.04376,4.10441
+Frame,Rear plate with ports,pad,1.7522,1.77848
+Sensors,Vision SoC and imager,pcb,0.612,0.62118
+Sensors,IMU and MCU,pcb,0.252,0.25578
+Sensors,Camera surround,eye,0.23997,0.24357
+Sensors,Camera ring,sea,0.00911,0.00924
+Sensors,Lens,eye,0.00283,0.00287
+Sensors,Objective,pad,0.00071,0.00072
+Shutter,Channel -1,ink,0.0432,0.04385
+Shutter,Keeper -1,pad,0.00648,0.00658
+Shutter,End stop -1,ink,0.01229,0.01247
+Shutter,Channel 1,ink,0.0432,0.04385
+Shutter,Keeper 1,pad,0.00648,0.00658
+Shutter,End stop 1,ink,0.01229,0.01247
+Shutter,Slide 10 mm toward centre to block camera,sea,0.09205,0.09343
+Frame,R Vented temple and hook,ink,3.08792,3.13423
+Frame,R Access panel,pad,0.93034,0.9443
+Feedback,R Haptic motor,sea,0.14901,0.15125
+Feedback,R Open ear speaker,pcb,0.3528,0.35809
+Feedback,R Identity inlay,sea,0.00068,0.00069
+Feedback,R Identity inlay,sea,0.00116,0.00118
+Feedback,R Identity inlay,sea,0.00165,0.00167
+Feedback,R Volume rocker,sea,0.19557,0.19851
+Feedback,R Volume ridge,ivory,0.00214,0.00217
+Feedback,R Volume ridge,ivory,0.00214,0.00217
+Frame,L Vented temple and hook,ink,3.09585,3.14228
+Frame,L Access panel,pad,0.96788,0.9824
+Feedback,L Haptic motor,sea,0.14901,0.15125
+Feedback,L Open ear speaker,pcb,0.3528,0.35809
+Feedback,L Identity inlay,sea,0.00068,0.00069
+Feedback,L Identity inlay,sea,0.00116,0.00118
+Feedback,L Identity inlay,sea,0.00165,0.00167
+Feedback,L Repeat or cancel,sea,0.10704,0.10864
+Feedback,L Raised centre dot,ivory,0.00319,0.00324
+Feedback,Cable relief,pad,0.08294,0.08418
+Feedback,Breakaway collar,sea,0.08482,0.0861
+Feedback,Removable tether end,ink,0.17241,0.175
+Rims,R Removable rim 53,ink,1.04926,1.065
+Inserts,R Tint blank 1 mm,lens,2.24013,2.27374
+Rims,L Removable rim 53,ink,1.04926,1.065
+Inserts,L Tint blank 1 mm,lens,2.24013,2.27374
+Pack,Twin loop case,ink,60.35159,61.25686
+Pack,Removable vent panel,pad,15.29779,15.52726
+Pack,Recess guard,ink,0.65691,0.66676
+Pack controls,SOS hold,amber,0.88951,0.90285
+Pack controls,SOS dots,ivory,0.00277,0.00281
+Pack controls,SOS dots,ivory,0.00277,0.00281
+Pack controls,SOS dots,ivory,0.00277,0.00281
+Pack controls,Remote assist permission switch bed,eye,0.47519,0.48232
+Pack controls,Offline default - slide to enable sharing,sea,0.21457,0.21779
+Pack controls,Sharing status lamp,ivory,0.00628,0.00638
+Pack controls,USB C recess,eye,0.25391,0.25772
+Pack controls,10 Ah removable battery envelope,ink,196.0,198.94
+Pack controls,Pi 4B envelope,pcb,105.952,107.54128
+Pack controls,Satellite receiver,sea,12.6,12.789
+Pack controls,Audio and stereo amp,pcb,20.124,20.42586
+Pack controls,Tether alarm,red,1.24407,1.26273
+Pack controls,Cable jack,sea,0.49901,0.5065
